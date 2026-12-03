@@ -85,7 +85,8 @@ Run after every change to `SKILL.md` or `references/`. Use Check mode for cases 
 
 > To jest „szybkie" rozwiązanie — naprawdę. Cena: 3.5 zł i 2,5 zł.
 
-- **Must flag:** closing straight quote, unspaced or stray em dash, decimal point mixed with comma.
+- **Must flag:** closing straight quote, the em dash, decimal point mixed with comma.
+- **Must fix dash:** em dash becomes a comma, colon or spaced hyphen " - "; never an em or en dash in the output.
 
 ## 12. Load-bearing language (legal)
 

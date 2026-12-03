@@ -213,16 +213,11 @@ def lint(text, lang=None, headings=None):
         if masked.count("„") != masked.count("”") and not re.search(r'„[^”"\n]{1,200}"', masked):
             add("P1", "pl-quote-unbalanced", 0, f"{masked.count('„')}x „ vs {masked.count('”')}x ”",
                 "opening and closing marks do not match")
-    em = [m for m in re.finditer(r"—", masked)]
-    allowed = max(1, words // 500)
-    if len(em) > allowed:
-        add("P1", "dash-em-budget", em[allowed].start(), "—",
-            f"{len(em)} em dashes in {words} words (budget {allowed}); none on slides")
-    if lang == "pl":
-        for m in re.finditer(r"\S—\S", masked):
-            add("P1", "pl-dash-unspaced", m.start(), m.group(0), "unspaced em dash inside Polish text")
-        if em and re.search(r" – ", masked):
-            add("P2", "dash-mixed", em[0].start(), "— and –", "mixes em dash and spaced en dash; choose one")
+    # long dashes (em and en) are banned: the plain hyphen-minus is the house style
+    for m in re.finditer(r"[—–]", masked):
+        name = "em dash" if m.group(0) == "—" else "en dash"
+        add("P1", "dash-long", m.start(), masked[max(0, m.start() - 12):m.end() + 12].strip(),
+            f"{name}; use a plain hyphen-minus ' - ' (or a comma, colon, full stop); range: 2012-2020")
     excl = masked.count("!")
     if excl > max(1, words // 1000):
         add("P2", "exclamation", masked.index("!"), "!", f"{excl} exclamation marks in {words} words")
@@ -341,7 +336,7 @@ def lint(text, lang=None, headings=None):
             add("P2", "tier2-cluster", pm.start(), ", ".join(sorted(set(seen))),
                 "two or more tier-2 words in one paragraph")
 
-    # em-dash style, emoji outside headings are left to judgment
+    # emoji outside headings are left to judgment
     out.sort(key=lambda f: (f["line"], SEV_ORDER[f["sev"]]))
     return {"lang": lang, "words": words, "findings": out}
 

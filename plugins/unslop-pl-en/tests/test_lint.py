@@ -52,8 +52,16 @@ class PolishChecks(unittest.TestCase):
                 "To zmiana nawyków, nie jednorazowy event.")
         self.assertEqual(rules(text, sev="P1").count("contrast-candidate"), 3)
 
-    def test_unspaced_em_dash(self):
-        self.assertIn("pl-dash-unspaced", rules("Szybko—i tanio."))
+    def test_em_dash_is_flagged(self):
+        self.assertIn("dash-long", rules("Szybko — i tanio.", sev="P1"))
+        self.assertIn("dash-long", rules("Fast - and cheap — maybe.", lang="en", sev="P1"))
+
+    def test_en_dash_is_flagged(self):
+        self.assertIn("dash-long", rules("Zespół – pięć osób – wdrożył moduł.", sev="P1"))
+
+    def test_plain_hyphen_is_clean(self):
+        self.assertNotIn("dash-long", rules("Zespół - pięć osób - wdrożył moduł w latach 2012-2020."))
+        self.assertNotIn("dash-long", rules("Biało-czerwona flaga.", lang="pl"))
 
     def test_code_is_ignored(self):
         text = "Opis.\n\n```\nprint('kompleksowe rozwiązanie')\n```\n"

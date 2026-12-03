@@ -75,7 +75,7 @@ One form per document. Check pronouns and verb endings together: Wasz, Wam, Wasi
 ## 6. Typography and formatting
 
 - **Quotation marks:** „cudzysłów polski” (U+201E opening, U+201D closing); nested: «…». Straight "…" and a mismatched pair („…") are both errors.
-- **Dashes:** the spaced en dash (–) is standard in digital Polish text; the em dash (—) appears in print and is correct, but models overuse it. Do not mix both in one document. Em dash without spaces inside Polish text is a tell. Budget: about one em dash per 500 words in prose, none on slides.
+- **Dashes:** the author's rule is the plain hyphen-minus (-), the key next to 0, and no long dashes (— pauza, – półpauza) anywhere. Aside or pause: spaced hyphen " - " ("Zespół - pięć osób - wdrożył moduł"). Range: "2012-2020", "10-15 osób", or "od … do …". Compound words keep the unspaced hyphen ("biało-czerwony", "REMIT-u"). Normative Polish typography does prescribe pauza/półpauza for asides and ranges, so this is a deliberate style choice, and it makes the text consistent with how people type. Prefer a comma, colon or full stop when the sentence reads better with one. In quoted or third-party text, leave the original dashes.
 - **Non-breaking space** after single-letter words (a, i, o, u, w, z) and between a number and its unit or "r." prevents a stranded letter at line end ("sierotki"). Add it in published copy; the linter reports plain spaces after single letters.
 - **Numbers:** decimal comma (3,5), thousands separated by a non-breaking space (1 000 000). Do not mix 3.5 and 3,5 in a document. Percent with or without a space: pick one and keep it.
 - **Dates:** 29 października 2026 r. or 29.10.2026; month names and weekdays lowercase; "r." after the year.
@@ -113,5 +113,4 @@ ważny, wysokiej jakości, odpowiedni, znaczący, liczny, wiele, różnorodny, s
 - "Wartość dodana" in accounting, VAT or economics.
 - "Ekosystem" in the context of an actual platform with named parts.
 - "Kompleksowy" when followed by an exact scope list.
-- Spaced en dash used as a range or aside in an otherwise plain text.
 - "Dostarczyć" for the literal handing over of a product, document or milestone.

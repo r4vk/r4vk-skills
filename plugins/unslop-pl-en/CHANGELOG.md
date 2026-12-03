@@ -2,6 +2,10 @@
 
 Versions follow semantic versioning. Bump `version` in `.claude-plugin/plugin.json` for every release.
 
+## 0.2.0
+
+New rule: no long dashes. The em dash (—) and the en dash (–) are no longer allowed (previously: budget of one em dash per 500 words, spaced en dash accepted in Polish). House style is the plain hyphen-minus (-), spaced for asides, unspaced in compounds and ranges. Linter: `dash-long` (P1) replaces `dash-em-budget`, `pl-dash-unspaced` and `dash-mixed`. SKILL.md, polish.md, english.md and the typography eval updated.
+
 ## 0.1.1
 
 Moved to the `r4vk-skills` marketplace. Only change in the skill: angle brackets removed from the description (PL-EN).

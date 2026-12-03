@@ -28,7 +28,7 @@ Word swaps alone barely help: structure and rhythm give a text away long after t
 | Email, chat reply | relaxed; decision first, no recap of context the reader has |
 | Docs, technical | do not flag terms with technical meaning; do not inject personality |
 | Academic, legal, medical | keep hedges, negations and absolutes exactly; flag, never soften |
-| Slides | nominal style is correct; zero em dashes; titles name the content |
+| Slides | nominal style is correct; no long dashes; titles name the content |
 
 3. **Mode.** Take it from the request; ask one short question only when the register is unclear and changes the verdict (who reads this, where does it appear).
 
@@ -80,7 +80,7 @@ Every hit is a candidate. Judge it in context; the linter has no morphology and 
 - **Build the sentence from an actor and a verb.** Prefer "Zespół wdrożył" to "Wdrożenie zostało zrealizowane przez zespół" and "perform an analysis" to "analyze". Keep a passive when the actor is irrelevant. The verb names the real operation (liczy, wysyła, porównuje), not a metaphor.
 - **Everyday word over elevated.** "Używać" not "wykorzystywać potencjał", "use" not "leverage". Elevated terms stay where they are the precise ones (law, security, medicine).
 - **Hedges:** one per claim. Calibrated hedging under real uncertainty stays.
-- **Punctuation budget.** Em dashes: rare in prose, none on slides. Exclamation marks: about one per 1,000 words. Use colons and semicolons. A colon that stages a payoff ("Najlepsze w tym: …") becomes a plain sentence.
+- **Dashes.** No long dash: neither the em dash (—) nor the en dash (–), in Polish or English, on slides or in prose. Use the plain hyphen-minus (-) typed with the minus key, with spaces for an aside or a pause ("Zespół - pięć osób - wdrożył"), without spaces inside compounds, and "2012-2020" or "od … do …" for ranges. Often a comma, colon, period or parentheses is the better fix than a swapped hyphen: do not just replace every dash mechanically. Quoted and third-party text keeps its dashes (flag, do not rewrite). Exclamation marks: about one per 1,000 words. Use colons and semicolons. A colon that stages a payoff ("Najlepsze w tym: …") becomes a plain sentence.
 
 ### Level 1: words
 
@@ -92,7 +92,7 @@ Apply the tiers in the language file. Tier 1: inspect every hit, replace stock u
 
 ## Voice
 
-Edit to the minimum that fixes the defect. A rough draft with a real voice must read as the same person afterwards. Leave strong human sentences alone, keep blunt language, humor, digressions and honest admissions, and do not make every paragraph equally tidy. When the user supplies a sample of their own writing, its habits (dash rate, sentence length, typical openings) override the generic budgets here.
+Edit to the minimum that fixes the defect. A rough draft with a real voice must read as the same person afterwards. Leave strong human sentences alone, keep blunt language, humor, digressions and honest admissions, and do not make every paragraph equally tidy. When the user supplies a sample of their own writing, its habits (sentence length, typical openings, exclamation rate) override the generic budgets here. The long-dash ban is not a budget: it holds even when the sample uses them, unless the user says otherwise.
 
 ## Guardrails
 
@@ -112,7 +112,7 @@ This skill serves good writing. It does not exist to evade AI detectors or discl
 ## Severity
 
 - **P0, trust breakers:** chat artifacts ("Mam nadzieję, że to pomoże"), leaked citation tokens, unfilled placeholders, invented facts, prompt-echo ("Oczywiście! Oto…"), claims that cannot be true (a present-tense role that ended).
-- **P1, clear tells:** invented-opponent contrasts, three or more contrast patterns or slogans per document, stock phrases and calques, wrong quotation marks, mixed address forms, em-dash overuse, significance inflation, aphoristic kickers, template headings.
+- **P1, clear tells:** invented-opponent contrasts, three or more contrast patterns or slogans per document, stock phrases and calques, wrong quotation marks, mixed address forms, any long dash (em or en), significance inflation, aphoristic kickers, template headings.
 - **P2, polish:** paragraph uniformity, nominalizations, hedge stacks, repeated sentence openings, decorative counts, typography slips.
 
 Quick pass: P0 and P1. Full audit: all three. Severity applies after the register, thresholds and protected uses.

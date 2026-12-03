@@ -58,7 +58,7 @@ Phrases: it's worth noting, it's important to note, at the end of the day, when 
 - **Kickers and summary endings:** "The tools change. The craft doesn't." / "In conclusion…". Delete; end on the most concrete sentence.
 - **Realization coda** in stories: "…and that's when I realized". End on the event.
 - **Formatting:** emoji in headings, bold in mid-sentence, bullets that chop one argument, a heading over two sentences.
-- **Punctuation budget:** em dash at most about one per 500 words, none on slides; exclamation mark about one per 1,000 words; use colons and semicolons.
+- **Dashes:** no em dash (—) and no en dash (–). Use a plain hyphen-minus (-) with spaces for an aside ("The team - five people - shipped it") and "2012-2020" for ranges; a comma, colon or full stop is often better. Quoted text keeps its dashes. Exclamation mark about one per 1,000 words; use colons and semicolons.
 
 ## 3. Typography
 
@@ -91,4 +91,3 @@ Check these when the English text was written or translated from Polish. They ar
 - "The photo is real, not a render."
 - "Robust" in structural engineering or statistics; "ecosystem" around a platform with named parts; "landscape" in geography.
 - Calibrated hedging in scientific or legal text.
-- One em dash used for a real interruption in a long text.
